@@ -4,4 +4,4 @@ I am an aspiring Data Analyst & Data Scientist passionate about uncovering patte
 
 - 🌱 **Skills & Tools:** Python (Pandas, NumPy, Matplotlib, Scikit-Learn), SQL, Power BI, Excel
 - 📊 **Interests:** Exploratory Data Analysis (EDA), Data Visualization, Machine Learning
-- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/deepak2407)
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/deepak2407) | dk2029627@gmail.com
